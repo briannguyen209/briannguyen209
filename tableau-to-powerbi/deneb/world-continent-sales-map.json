@@ -9,6 +9,10 @@
   },
   "transform": [
     {
+      "calculate": "datum.RegionCountryName",
+      "as": "CountryName"
+    },
+    {
       "lookup": "CountryName",
       "from": {
         "data": {
