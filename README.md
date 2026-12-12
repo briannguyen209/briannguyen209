@@ -1,81 +1,111 @@
-### Hi there 👋
-
-<h2>I'm Brian.</h2>
-
-<h3> 💻 &nbsp;About Me </h3>
-
-- 🎓 &nbsp; Bachelor of Software Engineering, University of Transport and Communications.
-- ⚡️ &nbsp; Data Solutions Developer at the Ministry of Children, Community and Social Services, Government of Ontario.
-- 🛢 &nbsp; Data engineer since 2019, building ETL pipelines, data warehouses and reporting on the Microsoft data stack. Started out as a C#/.NET developer.
-- 🤖 &nbsp; Building with AI every day: I use Claude and Claude Code to design, code and ship deliverables much faster.
-- 🌍 &nbsp; Living in Vaughan, Ontario, Canada.
-
-
-<h3> 🚀 &nbsp;What I'm Working On </h3>
-
-- 🛢 &nbsp; **Data pipelines and warehousing:** ETL with SSIS, Azure Data Factory and Databricks, from source systems to reporting-ready models.
-- 📊 &nbsp; **Advanced Power BI visuals:** bringing Deneb and Vega-Lite custom visuals into my team's reporting.
-- 🔌 &nbsp; **API integrations:** connecting third-party REST APIs to business workflows, with small desktop tools that pair with hardware like barcode scanners and label printers.
-- 🧩 &nbsp; **Browser extensions:** Chrome extensions that add custom features to web apps teams already use.
-- 🔁 &nbsp; **Workflow automation:** scheduled checks and alerts built with Zapier, Power Automate and chat bots.
-- 🖥 &nbsp; **Local AI:** a GPU server for running LLMs locally for coding, data modeling and ML.
-
-
-
-<h3> 🛠 &nbsp;Tech Stack</h3>
-
-- 🛢 &nbsp;**Data Engineering**
-  ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-  ![SSIS](https://img.shields.io/badge/-SSIS-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-  ![Azure Data Factory](https://img.shields.io/badge/-Azure%20Data%20Factory-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-  ![Databricks](https://img.shields.io/badge/-Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-- 📊 &nbsp;**Analytics & Power Platform**
-  ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-  ![Deneb](https://img.shields.io/badge/-Deneb%20%2F%20Vega--Lite-333333?style=flat)
-  ![Power Automate](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat&logo=powerautomate&logoColor=white)
-  ![Power Apps](https://img.shields.io/badge/-Power%20Apps-742774?style=flat&logo=powerapps&logoColor=white)
-- 🤖 &nbsp;**AI & Automation**
-  ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat&logo=claude&logoColor=white)
-  ![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
-  ![Zapier](https://img.shields.io/badge/-Zapier-FF4F00?style=flat&logo=zapier&logoColor=white)
-  ![REST APIs](https://img.shields.io/badge/-REST%20APIs-333333?style=flat&logo=postman)
-  ![Telegram Bots](https://img.shields.io/badge/-Telegram%20Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
-- 🌐 &nbsp;**Software Development**
-  ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-  ![ASP.NET Core](https://img.shields.io/badge/-ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![Chrome Extensions](https://img.shields.io/badge/-Chrome%20Extensions-4285F4?style=flat&logo=googlechrome&logoColor=white)
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  ![HTML](https://img.shields.io/badge/-HTML-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-- 🗄 &nbsp;**Server Administration**
-  ![Windows Server](https://img.shields.io/badge/-Windows%20Server-0078D4?style=flat&logo=windows&logoColor=white)
-  ![Active Directory](https://img.shields.io/badge/-Active%20Directory-0078D4?style=flat&logo=windows&logoColor=white)
-  ![SQL Agent](https://img.shields.io/badge/-SQL%20Agent%20Jobs-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-  ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-- ⚙️ &nbsp;**Tools**
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  ![VS Code](https://img.shields.io/badge/-VS%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
-  ![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-333333?style=flat&logo=visualstudio&logoColor=5C2D91)
-
-
-<p>
-<a href="https://github.com/briannguyen209">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=briannguyen209&show_icons=true&theme=radical" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=briannguyen209&theme=radical&layout=compact&exclude_lang=java+r" />
-</a>
+<!-- Header banner -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi,%20I'm%20Brian%20👋&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Engineer%20·%20Automation%20·%20AI-assisted%20Builder&descAlignY=58&descSize=18" />
 </p>
 
-
-<h3> 🤝🏻 &nbsp;Connect with Me </h3>
+<!-- Typing intro -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Data+Engineer+since+2019;Building+ETL+pipelines+on+the+Microsoft+stack;Turning+raw+data+into+decisions+with+Power+BI;Automating+workflows+with+APIs+and+Zapier;Shipping+faster+with+Claude+Code" alt="Typing intro" />
+</p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/briannguyen209"><img src="https://img.shields.io/badge/-Brian%20Nguyen-0077B5?style=flat-square&logo=Linkedin&logoColor=white"/></a>
-<a href="https://facebook.com/vuna86"><img src="https://img.shields.io/badge/-Brian%20Nguyen-3423A6?style=flat-square&logo=facebook&logoColor=white"/></a>
-<a href="mailto:brian.nguyen209@gmail.com"><img src="https://img.shields.io/badge/-brian.nguyen209@gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/briannguyen209"><img src="https://img.shields.io/badge/LinkedIn-Brian%20Nguyen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:brian.nguyen209@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=briannguyen209&style=for-the-badge&color=2C5364&label=Profile%20views" alt="Profile views"/>
 </p>
 
+---
 
-Last Edited on: 12/12/2026
+<h3>💻 &nbsp;About Me</h3>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+- ⚡️ **Data Solutions Developer** at the Ministry of Children, Community and Social Services, Government of Ontario
+- 🛢 **Data engineer since 2019**: ETL pipelines, data warehouses and reporting on the Microsoft data stack
+- 💻 Started out as a **C#/.NET developer**, so I build the tools around the data too
+- 🤖 Working with **Claude and Claude Code** every day to design, write and ship faster
+- 🎓 B.Eng. in Software Engineering, University of Transport and Communications
+- 🌍 Based in **Vaughan, Ontario, Canada**
+
+</td>
+<td width="40%" valign="top">
+
+```yaml
+brian:
+  role: Data Engineer
+  since: 2019
+  stack: [SQL Server, SSIS, ADF,
+          Databricks, Power BI]
+  code:  [Python, C#, JavaScript]
+  loves: [automation, clean data,
+          tools that save time]
+  learning: [local LLMs, Lean Six Sigma]
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+<h3>🚀 &nbsp;What I'm Working On</h3>
+
+| | Focus | What it involves |
+|:-:|---|---|
+| 🛢 | **Data pipelines & warehousing** | ETL with SSIS, Azure Data Factory and Databricks, from source systems to reporting-ready models |
+| 📊 | **Advanced Power BI visuals** | Bringing Deneb and Vega-Lite custom visuals into team reporting |
+| 🔌 | **API integrations** | Connecting third-party REST APIs to business workflows, including desktop tools that work with barcode scanners and label printers |
+| 🧩 | **Browser extensions** | Chrome extensions that add custom features to web apps teams already use |
+| 🔁 | **Workflow automation** | Scheduled checks and alerts with Zapier, Power Automate and chat bots |
+| 🖥 | **Local AI** | A GPU server for running LLMs locally for coding, data modeling and ML |
+
+---
+
+<h3>🛠 &nbsp;Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cs,dotnet,js,react,html,css,azure,powershell,windows,git,github,vscode,visualstudio&perline=7" alt="Skill icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL%20Agent%20Jobs-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Deneb%20%2F%20Vega--Lite-1F4E79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-333333?style=for-the-badge&logo=postman&logoColor=FF6C37"/>
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
+---
+
+<h3>📈 &nbsp;GitHub Stats</h3>
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=briannguyen209&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=briannguyen209&theme=tokyonight" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=briannguyen209&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Good data pipelines are invisible. You only notice them when they break."</i>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" />
+</p>
