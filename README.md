@@ -93,8 +93,8 @@ brian:
 <h3>📈 &nbsp;GitHub Stats</h3>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=briannguyen209&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=briannguyen209&theme=tokyonight" alt="Top languages" />
+  <img src="./metrics/stats.svg" alt="GitHub stats" />
+  <img src="./metrics/languages.svg" alt="Top languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=briannguyen209&theme=tokyonight&hide_border=true" />
