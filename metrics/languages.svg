@@ -21,11 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="296.01745613019864" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="296.01745613019864" y="0" width="146.41662442980234" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="442.43408056000095" y="0" width="7.138535584724489" height="8" fill="#C1F12E"/>
-                    <rect mask="url(#languages-bar)" x="449.5726161447255" y="0" width="6.627263330553016" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="456.19987947527846" y="0" width="3.8001205247215357" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="297.7239480896977" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="297.7239480896977" y="0" width="144.8929330268635" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="442.6168811165612" y="0" width="7.06424808258888" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="449.68112919915006" y="0" width="6.558296406878195" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="456.23942560602825" y="0" width="3.760574393971707" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>64.35%</div>
+                                <div>64.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -48,7 +48,7 @@
                                 Batchfile
                             </div>
                             <small>
-                                <div>1.55%</div>
+                                <div>1.54%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -59,7 +59,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>0.83%</div>
+                                <div>0.82%</div>
                             </small>
                         </div>
                     </section>
@@ -72,7 +72,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>31.83%</div>
+                                <div>31.5%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -83,7 +83,7 @@
                                 PowerShell
                             </div>
                             <small>
-                                <div>1.44%</div>
+                                <div>1.43%</div>
                             </small>
                         </div>
                     </section>
